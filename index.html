@@ -1,15 +1,115 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
-    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-    <!-- Babel allows JSX to run in the browser -->
-    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-  </head>
-  <body>
-    <div id="root"></div>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mysticlad | Portfolio</title>
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+    <!-- Translation Script -->
+  <script src="translate.js"></script>
+</head>
+<body class="bg-[#0f0f12] text-gray-300 font-sans antialiased">
 
-    <!-- Link your external .jsx file here -->
-    <script type="text/babel" src="src/App.jsx"></script>
-  </body>
+  <!-- Navbar -->
+  <nav class="sticky top-0 bg-[#0f0f12]/90 backdrop-blur-md border-b border-gray-800/50 z-50">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#home" data-translate="name" class="text-xl font-bold tracking-tight text-white hover:text-indigo-400 transition-colors">
+        Mohamed Mohamed<span class="text-indigo-500">.</span>
+      </a>
+      <div class="flex items-center space-x-8 text-sm font-medium">
+        <a href="#home" data-translate="nav-home" class="hover:text-white transition-colors">Home</a>
+        <a href="#works" data-translate="nav-works" class="hover:text-white transition-colors">My Works</a>
+        <a href="#contact" data-translate="nav-contact" class="hover:text-white transition-colors">Contact</a>
+        
+        <!-- Language Toggle Button -->
+        <button id="lang-toggle" class="px-3 py-1 bg-gray-800 hover:bg-gray-700 text-xs font-semibold rounded text-indigo-400 border border-gray-700 transition-all">
+          العربية
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="max-w-3xl mx-auto px-6 pt-32 pb-24 text-center">
+    <h1 data-translate="hero-title" class="text-5xl md:text-6xl font-black tracking-tight text-white mb-6 leading-tight">
+      Designing Digital <br class="hidden sm:block"> Experiences
+    </h1>
+    <p data-translate="hero-desc" class="text-lg text-gray-400 max-w-xl mx-auto mb-10 leading-relaxed">
+      I am a frontend developer focused on crafting sleek, functional websites, custom web layouts, and interactive applications.
+    </p>
+    <div class="flex justify-center space-x-4">
+      <a href="#works" data-translate="btn-works" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-500 text-white font-medium rounded-lg transition-all shadow-lg shadow-indigo-600/20 text-sm">
+        View Projects
+      </a>
+      <a href="#contact" data-translate="btn-contact" class="px-6 py-3 bg-gray-800 hover:bg-gray-700 text-gray-200 font-medium rounded-lg transition-all text-sm border border-gray-700">
+        Contact Me
+      </a>
+    </div>
+  </section>
+
+  <!-- Works Section -->
+  <section id="works" class="max-w-5xl mx-auto px-6 py-20 border-t border-gray-900">
+    <div class="text-center mb-16">
+      <h2 data-translate="works-title" class="text-3xl font-bold text-white mb-3">Selected Works</h2>
+      <p data-translate="works-subtitle" class="text-gray-400 text-sm">A showcase of custom platforms, web portals, and system architectures built recently.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Project 1: Fire Craft -->
+      <div class="group bg-[#16161c] border border-gray-800/60 rounded-xl p-6 hover:border-indigo-500/50 transition-all duration-300 flex flex-col justify-between">
+        <div>
+          <h3 data-translate="p1-title" class="text-xl font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors">Fire Craft Server Portal</h3>
+          <p data-translate="p1-desc" class="text-gray-400 text-sm mb-6 leading-relaxed">A complete front-end codebase redesign featuring a customized layout asset framework, smooth-scrolling mechanics, and optimized UI architecture for a multiplayer community ecosystem.</p>
+        </div>
+        <div>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-2.5 py-1 text-xs font-medium bg-orange-950/50 text-orange-400 rounded border border-orange-900/50">HTML5</span>
+            <span class="px-2.5 py-1 text-xs font-medium bg-blue-950/50 text-blue-400 rounded border border-blue-900/50">CSS3 Layouts</span>
+            <span class="px-2.5 py-1 text-xs font-medium bg-indigo-950/50 text-indigo-400 rounded border border-indigo-900/50">UI/UX</span>
+          </div>
+          <a href="https://mmelkhalfy.github.io/firecraft/" target="_blank" data-translate="launch-link" class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1">
+            Launch Portal &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 2: Astralis SMP -->
+      <div class="group bg-[#16161c] border border-gray-800/60 rounded-xl p-6 hover:border-indigo-500/50 transition-all duration-300 flex flex-col justify-between">
+        <div>
+          <h3 data-translate="p2-title" class="text-xl font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors">Astralis SMP Platform</h3>
+          <p data-translate="p2-desc" class="text-gray-400 text-sm mb-6 leading-relaxed">Front-end web architecture built to manage, display, and coordinate systems for a dedicated custom multiplayer SMP project network.</p>
+        </div>
+        <div>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-2.5 py-1 text-xs font-medium bg-purple-950/50 text-purple-400 rounded border border-purple-900/50">Web Design</span>
+            <span class="px-2.5 py-1 text-xs font-medium bg-zinc-800/50 text-zinc-300 rounded border border-zinc-700/50">Front-end Integration</span>
+          </div>
+          <a href="https://mmelkhalfy.github.io/astralis/" target="_blank" data-translate="live-link" class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1">
+            View Live Site &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="max-w-xl mx-auto px-6 py-20 border-t border-gray-900 text-center">
+    <h2 data-translate="contact-title" class="text-3xl font-bold text-white mb-4">Get In Touch</h2>
+    <p data-translate="contact-desc" class="text-gray-400 text-sm mb-8 leading-relaxed">
+      Have a server frontend project in mind or want to collaborate on clean layout engineering? Let's connect.
+    </p>
+    <a href="https://wa.me/201558807620" data-translate="contact-btn" class="inline-block px-8 py-3.5 bg-white hover:bg-gray-100 text-gray-900 font-semibold rounded-lg transition-all text-sm shadow-xl">
+      Say Hello
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="max-w-5xl mx-auto px-6 py-12 border-t border-gray-900/50 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+    <p>&copy; 2026 Mohamed Mohamed. All rights reserved.</p>
+    <p data-translate="footer-built">Built with pure HTML & Tailwind CSS</p>
+  </footer>
+</body>
 </html>
